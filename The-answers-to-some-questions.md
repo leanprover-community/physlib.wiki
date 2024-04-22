@@ -12,4 +12,6 @@ This depends. If the broad area of high energy physics your paper lies in has al
 
 - **What are the current limitations of this project?** 
 
+There is a steep learning curve for Lean, this combined with a current lack of broad usage in the high-energy physics community, means it is not so appealing for high energy physicists to learn Lean.
 
+There are certain areas of mathematics heavily used in high energy physics that have yet to be formalised.
