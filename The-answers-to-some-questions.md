@@ -4,7 +4,12 @@ The project to formalise mathematics only started in 2017. It has taken a while 
 
 - **Can we formalise, using Lean, everything in high energy physics?** 
 
-Unlikely. There are some statements in high energy physics which are simply too hand-wavy to be formalised in Lean. However, if a paper contains such statements, it does not mean that nothing in that paper can be formalised. One can simply put a comment about the hand-wavy-ness going on and formalise the more precise statements. This is still beneficial. 
+There are four types of statements in high energy physics: Precise statements made in a precise way. Imprecise statements made in a precise way. Precise statements made in an imprecise way. And imprecise statements made in an imprecise way. Each of these type of statements has its advantages. For instance, an imprecise statements made in an imprecise way is useful when we don't get bogged down in the details, because what is important is the big picture. 
+
+Both precise and imprecise statements made in a precise way lend themselves to formalisation in Lean. Statements made in an imprecise way do not naturally lead themselves to formalisation. However, not all hope is lost, and there are a number of strategies  one may take: 
+
+- Make the necessary assumptions such that the statement becomes precisely made. 
+- Make the imprecise statement part of the assumptions of other theorems, proofs, definitions etc, making a comment about the context of the imprecise statement.
 
 - **How much work would it be to formalise my paper on X?** 
 
