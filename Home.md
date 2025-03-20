@@ -1,1 +1,1 @@
-Welcome to the HepLean wiki!
+There is no content in this Wiki. Please see the PhysLean [website](https://physlean.com)
