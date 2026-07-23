@@ -1,1 +1,1 @@
-There is no content in this Wiki. Please see the PhysLean [website](https://physlean.com)
+There is no content in this Wiki. Please see the Physlib [website](https://physlib.org).
